@@ -52,3 +52,19 @@
   text-decoration: none;
   color: black;
 }
+
+.mobile-menu__authentication-container {
+  display: flex;
+  margin: 0 0 0 20px;
+  gap: 20px;
+  font-family: "Cabinet Grotesk";
+  font-weight: 700;
+  font-size: 20px;
+}
+
+.mobile-menu__log-in,
+.mobile-menu__sign-up {
+  cursor: pointer;
+  color: rgba(0, 0, 0, 1);
+  transition: color 0.2s ease;
+}

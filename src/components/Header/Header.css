@@ -140,6 +140,10 @@
     align-items: center;
   }
 
+  .header__authentication-container {
+    display: none;
+  }
+
   .header__top {
     width: 100%;
     display: flex;
@@ -166,6 +170,9 @@
 }
 
 @media screen and (max-width: 500px) {
+  /* .header__authentication-container {
+    display: block;
+  } */
   .header {
     padding: 18px 0 25px;
   }

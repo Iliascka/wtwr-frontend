@@ -48,11 +48,11 @@ function MobileMenu({
           </button>
         </>
       ) : (
-        <div className="header__authentication-container">
-          <p className="header__sign-up" onClick={handleSignUp}>
+        <div className="mobile-menu__authentication-container">
+          <p className="mobile-menu__sign-up" onClick={handleSignUp}>
             Sign Up
           </p>
-          <p className="header__log-in" onClick={handleLoginModal}>
+          <p className="mobile-menu__log-in" onClick={handleLoginModal}>
             Log in
           </p>
         </div>
