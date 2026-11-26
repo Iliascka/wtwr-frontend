@@ -34,7 +34,7 @@ function App() {
   const isProfile = location.pathname === "/profile";
   const [weatherData, setWeatherData] = useState({
     type: "",
-    temp: { F: 999, C: 999 },
+    temp: { F: null, C: null },
     city: "",
     condition: "",
     isDay: false,

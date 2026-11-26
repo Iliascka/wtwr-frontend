@@ -22,7 +22,10 @@ function WeatherCard({ weatherData }) {
   return (
     <section className="weather-card">
       <p className="weather-card__temp">
-        {weatherData.temp[currentTemperatureUnit]}°{currentTemperatureUnit}
+        {weatherData.temp[currentTemperatureUnit] === null
+          ? "Weather unavailable"
+          : `${weatherData.temp[currentTemperatureUnit]}
+        °${currentTemperatureUnit}`}
       </p>
 
       <img
