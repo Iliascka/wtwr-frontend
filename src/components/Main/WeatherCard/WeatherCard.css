@@ -10,7 +10,6 @@
 .weather-card__temp {
   font-family: "Cabinet Grotesk";
   font-weight: 700;
-  font-size: 16px;
   color: rgba(255, 255, 255, 1);
   font-size: 36px;
   line-height: 40px;
@@ -24,4 +23,10 @@
   object-fit: cover;
   object-position: right top;
   width: 100%;
+}
+
+@media screen and (max-width: 500px) {
+  .weather-card__temp {
+    font-size: 24px;
+  }
 }
